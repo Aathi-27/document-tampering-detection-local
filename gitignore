@@ -1,0 +1,15 @@
+# Environments
+.venv/
+__pycache__/
+*.pyc
+
+# Artifacts
+artifacts/*
+!artifacts/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.log
